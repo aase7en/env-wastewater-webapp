@@ -1,6 +1,6 @@
 # ENV-ARCH-001 — Project Operating Architecture + Graph + Unified Roadmap
 
-Status: REVIEW_REQUESTED
+Status: DELIVERED / CLOSED — reviewed head `2d58c684330d4db0e80bda0c8fc2ebd8890e4eef`, PR #39 merged on main as `08db62c821cf7b95aaeb373c603d77ccc4d9b98a` (2026-08-28 closure record in CURRENT-WORK.md; pre-registry lane). Status reconciled 2026-12-01; this WO confers no execution authority.
 Owner: GPT + SunDay-Worker 1
 Reviewer: independent read-only reviewer
 Merge owner: GPT

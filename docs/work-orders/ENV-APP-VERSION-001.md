@@ -1,7 +1,10 @@
 # ENV-APP-VERSION-001 — ระบบเลขเวอร์ชัน release + ปรับปรุง README (Work Order)
 
-สถานะ: **IMPLEMENTATION COMPLETE — REVIEW_REQUESTED (implementation PR
-เปิดรอรีวิวอิสระ D5; lane ไม่ merge เอง)** claim
+สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01: implementation merged
+via PR #168 `5bca608` (second parent = D5-APPROVED reviewed head
+`88f43dd`); claim `ENV-APP-VERSION-001-C1` CLOSED generation 1
+(2026-11-12); บันทึกเดิม: IMPLEMENTATION COMPLETE — REVIEW_REQUESTED
+รอรีวิวอิสระ D5; lane ไม่ merge เอง — ห้าม implementer merge เป็นกฎเดิม; this WO confers no execution authority** claim
 `ENV-APP-VERSION-001-C1` generation 1; implementation branch
 `feat/env-appversion-001` ตัดจาก main @
 `ebdfcee42d115dc7f2a1925cfec7a0a16ea533d9` (transition PR #167 merged);

@@ -1,5 +1,5 @@
 # WO-STAT-1: แก้ StatusBadge polarity — rename prop `status` → `operating`
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `frontend/src/components/pfd/StatusBadge.tsx` (interface + body),
 3 callsites (`ProcessFlowDiagram.tsx`, `DashboardPage.tsx`, `ReadingsListPage.tsx`),
 1 callsite กรณีพิเศษ (`EquipmentPage.tsx`),

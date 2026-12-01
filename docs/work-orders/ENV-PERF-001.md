@@ -1,7 +1,10 @@
 # ENV-PERF-001 — Top-5 performance slice: lazy routes, N+1 fix, atomic reading RPC, form-save UX, consistency sweep (Work Order)
 
-สถานะ: **IN PROGRESS — D4 เสร็จ, implementation PR เปิดรอรีวิวอิสระ
-(STOP ที่ REVIEW_REQUESTED — ห้าม merge โดย implementer)** claim
+สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01: implementation merged
+via PR #171 `9d2fa1f` (second parent = D5-R2-APPROVED reviewed head
+`87c1351`); claim `ENV-PERF-001-C1` CLOSED generation 1 (2026-11-12);
+บันทึกเดิม: IN PROGRESS — D4 เสร็จ รอรีวิวอิสระ (ห้าม implementer merge
+เป็นกฎเดิม; this WO confers no execution authority)** claim
 `ENV-PERF-001-C1` generation 1; implementation base
 `4b4a4820e1ba39317bd8e873d58b694220d7faa3` = merge SHA ของ transition PR
 #170 (main หลัง transition รีวิวแล้ว merge 12 พฤศจิกายน 2569); สาขา implementation:

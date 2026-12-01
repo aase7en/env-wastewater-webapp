@@ -1,7 +1,6 @@
 # ENV-VIS-STORY-001-NUM — Simulated Numeric Effects N3+N4 (Work Order, C1 slice)
 
-Status: CLOSED — delivered via PR #158 (merged fe96f7f); closeout
-transition pending. Claim `ENV-VIS-STORY-001-NUM-C1`
+Status: CLOSED — delivered via PR #158 (merged `fe96f7f`, second parent = D5-R3-APPROVED reviewed head `f0c8f31`, cross-model Terra review); claim closeout merged — ENV-VIS-STORY-001-NUM-C1 CLOSED generation 1 (2026-11-10). This WO confers no execution authority. Claim `ENV-VIS-STORY-001-NUM-C1`
 (generation 1); base `bd5a9414fe696237154af0fa1a5b529258dfdc2b` (main at
 claim transition, merged via PR #157). Branch `feat/env-visstory-001-num`
 in registered worktree `env-visstory-001num`. Receipts durable in

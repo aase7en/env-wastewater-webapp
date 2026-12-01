@@ -1,6 +1,6 @@
 # WO-OAUTH-1: schema migration — pending role + provisioning trigger + audit
 
-Status: done (2026-07-21, zcode) — commit pending verify by Fable5
+Status: done (2026-07-21, zcode) — pre-governance historical note. The original "commit pending [verify by Fable5]" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files:
 - `supabase/migrations/20260721000000_oauth1_pending_role.sql` (NEW)
 - `reports/schema-snapshot-live.md` (regenerate)

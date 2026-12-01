@@ -1,6 +1,6 @@
 # ENV-AUTONOMY-002 — Autonomy runtime fail-closed hardening
 
-Status: CLAIMED / BOOTSTRAP_CONTROL (registered 2026-10-05)
+Status: DELIVERED / CLOSED — hardening implementation merged via PR #99 `e7d83db` (second parent = reviewed head `3a9313c`; R4 APPROVED issuecomment-6012779129; exact-head CI success; post-main suites 379+482 subtests green); claim ENV-AUTONOMY-002-C1 CLOSED generation 1 (2026-10-06 per the registry action; registry closeout transition merged as PR #100 `08c08ebf`). Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: HIGH — admission control, protected-data boundary, lifecycle integrity.
 Repository: aase7en/env-wastewater-webapp.
 

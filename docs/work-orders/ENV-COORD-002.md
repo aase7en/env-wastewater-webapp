@@ -1,6 +1,6 @@
 # ENV-COORD-002 — Coordination Guard core + deterministic tests
 
-Status: RE-REVIEW_REQUESTED
+Status: DELIVERED / CLOSED (2026-10-06, owner-authorized C1 release — the claim-CLOSING transition) — guard implementation PR #84 merged `94c1a8f9`; C1 recovery hold recorded via PR #89 (`839ff34185dff675a7bfd4adf6350d6b2c1e4eaa`); C1 released and CLOSED by the owner decision (AUTHORIZE_C1_RELEASE_WITH_DURABLE_LOSS_RISK_RECORD) in PR #97 merged `8899636` — the registry diff of that merge flips this claim RECOVERY_HOLD→CLOSED; the same transition (titled for the water-watch claim registration it also carried) delivered the release at commit `245979a` (durable risk record `docs/work-orders/ENV-COORD-002-C1-RELEASE-RISK-RECORD.md`). PR #100 (`08c08ebf`) closed OTHER claims (ENV-AUTONOMY-002-C1 + ENV-WATER-WATCH-001-R1), not this one. Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: HIGH (project-control bootstrap)
 Owner / implementation model: GLM-5.3 MAX via ZCode
 Coordinator / integration owner: GPT-5.6 Sol

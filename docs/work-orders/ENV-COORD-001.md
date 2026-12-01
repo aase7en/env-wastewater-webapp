@@ -1,6 +1,6 @@
 # ENV-COORD-001 — Enforceable multi-agent coordination architecture
 
-Status: REVIEW_REQUESTED
+Status: DELIVERED / CLOSED — PR #82 (docs/env-coord-001) merged on main as `6360e149f42c419a8d7f878f28fc439e0ef1f6cc`, recorded APPROVED in the ENV-COORD-002 dependency receipts. Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: HIGH (project-control / multi-agent governance)
 Owner / architecture lead: GPT-5.6 Sol
 Implementation surface: docs-only architecture contract

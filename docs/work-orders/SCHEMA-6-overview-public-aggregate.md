@@ -1,5 +1,5 @@
 # WO-SCHEMA-6: public definer `v_overview_carbon` — anon-safe aggregate สำหรับหน้า `/`
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `supabase/migrations/20260720000000_schema6_overview_public_aggregate.sql` (ไฟล์ใหม่),
 `frontend/src/lib/supabase-queries.ts` (เพิ่ม 1 ฟังก์ชัน),
 `frontend/src/lib/overview.ts` (สลับ energy/carbon source)

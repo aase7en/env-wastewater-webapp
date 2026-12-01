@@ -155,7 +155,7 @@ first WO ("PROVENANCE → GISTDA → HII → TMD").
 
 ## Review gate
 
-Status: `REVIEW_REQUESTED`. Implementation owner does NOT self-merge.
+Status: `REVIEW_REQUESTED` — historical record, satisfied: the independent review completed and PR #72 merged as `b6256616216bc0b657fbcf15ff9a5dabde0f321a` (see the header Status: CLOSED / MERGED / POST-MERGE / DEPLOYED VERIFIED). This record confers no execution authority. Implementation owner does NOT self-merge.
 Independent reviewer must bind to the exact pushed PR head; any head change
 invalidates review. Required before merge: independent Standards + Spec
 review, exact-head CI, remote-diff audit.
