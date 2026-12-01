@@ -1,6 +1,6 @@
 # WO PROPOSAL — WO-STAB-006: alert unread optimistic-count double-decrement
 
-> **Status: ACTIVE — READY_FOR_IMPLEMENTATION.** GPT activation decision recorded 2026-08-24 after PR #26 review.
+> **Status: DELIVERED / CLOSED** — PR #30 (fix/p1-alert-unread-idempotent) merged on main as `72bd8f6088b177fb28017beda95c70a778d872e1` (Review Queue 2026-08-23: APPROVED and merged). Pre-registry lane. Status reconciled 2026-12-01; this WO confers no execution authority.
 > Execution order: **2 of 2** — do not start until WO-STAB-009 reaches `REVIEW_REQUESTED`.
 > Owner: GLM 5.3 (pure lib logic + tests — GLM lane). Stop at `REVIEW_REQUESTED`; GLM must not merge its implementation PR.
 

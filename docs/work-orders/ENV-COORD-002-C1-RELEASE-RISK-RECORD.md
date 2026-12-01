@@ -1,7 +1,6 @@
 # ENV-COORD-002-C1 — Durable release risk record
 
-Status: decision input for the project owner; no authority until this record
-reaches `main` through the normal control-transition review/merge path.
+Status: ON MAIN (historical decision input — consumed) — reached `main` through the normal control-transition path (commits `b3bedde5d26695a65fa0abdf7f7b8ec0b97594b9`/`1c281a8fd1b4b6353d5163bced70030e3f6f7d65`); the owner decision it informed (AUTHORIZE_C1_RELEASE_WITH_DURABLE_LOSS_RISK_RECORD, 2026-10-06) was made and executed via PR #97 `8899636`. The durable risk/rollback record remains the standing reference for the C1 release. Status reconciled 2026-12-01; this WO confers no execution authority.
 Date: 2026-10-05. Prepared by the ENV execution supervisor lane
 (GLM-5.3 MAX in-session; external dispatch disabled, quota/upstream UNKNOWN).
 

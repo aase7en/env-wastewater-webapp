@@ -1,6 +1,6 @@
 # WO PROPOSAL — WO-STAB-009: annotateRow PHI boundary (allowlist + safe-field projection)
 
-> **Status: ACTIVE — READY_FOR_IMPLEMENTATION.** GPT activation decision recorded 2026-08-24 after PR #26 review.
+> **Status: DELIVERED / CLOSED** — PR #29 (WO-STAB-009) merged on main as `590f41303ba7c949eb44b9844ccc8dab4675b34a`; the post-merge finding was remediated by PR #33 (merged `b33c630d6a10a262aa6cd16469efbf475c4338fd`, final closure recorded on PR #33). Pre-registry lane. Status reconciled 2026-12-01; this WO confers no execution authority.
 > Execution order: **1 of 2** (run before WO-STAB-006).
 > Owner: GLM 5.3 (lib/data-boundary work). Stop at `REVIEW_REQUESTED`; GLM must not merge its implementation PR.
 

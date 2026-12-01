@@ -1,6 +1,6 @@
 # ENV-MOBILE-001D — GLM-5.3 MAX Error-Visibility Regression
 
-Status: PRODUCTION_REMEDIATION_REQUIRED (lane stopped 2026-08-28; race reproduced 2/20 in repeat run — evidence in `docs/ai/handoffs/ENV-MOBILE-001D-GLM53.md`)
+Status: CLOSED (historical defect evidence; remediation delivered) — lane stopped 2026-08-28 with the race reproduced 2/20 in repeat run (evidence in `docs/ai/handoffs/ENV-MOBILE-001D-GLM53.md`); the required production remediation was subsequently delivered by ENV-MOBILE-001E (COMPLETE / PUSHED, checkpoint `b7c2623168da4d6fac8990a7f90180ee1b1326f1`, ancestor of main) and the underlying mobile-001 implementation merged as PR #40 `74675a53`. Status reconciled 2026-12-01; this WO confers no execution authority.
 Owner: GLM-5.3 MAX
 Coordinator / production owner: GPT-5.6 Sol Ultra
 Execution order: FIRST; Ultra production remediation starts only after this test lane stops.

@@ -1,6 +1,6 @@
 # ENV-COORD-002-C1 RECOVERY_HOLD Control Transition
 
-Status: proposal; this document and its registry edit have authority only after the exact reviewed commit is merged to main.
+Status: MERGED / SUPERSEDED (historical control transition) — this recovery-hold proposal merged as PR #89 `839ff34185dff675a7bfd4adf6350d6b2c1e4eaa`; the hold it recorded was later closed and superseded by the owner-decision C1 release in PR #97 `8899636` (see `ENV-COORD-002.md`, status reconciled 2026-12-01). Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: HIGH — central claim control and cross-session recovery.
 Repository: aase7en/env-wastewater-webapp.
 Date: 2026-09-26.
