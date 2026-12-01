@@ -1,6 +1,6 @@
 # ENV-MOBILE-001B — DailyForm Verification and Regression Evidence
 
-Status: DELIVERED / CLOSED — GLM-5.3 verification COMPLETE / PUSHED (2026-08-28; evidence in `docs/ai/handoffs/ENV-MOBILE-001B-GLM53.md`; its E2E spec retained as read-only historical regression evidence). Status reconciled 2026-12-01; this WO confers no execution authority.
+Status: DELIVERED / CLOSED — GLM-5.3 verification COMPLETE / PUSHED (2026-08-28; evidence in `docs/ai/handoffs/ENV-MOBILE-001B-GLM53.md`, written while PR #40 was still open); the verified mobile-001 implementation later merged as PR #40 `74675a53` (ancestor of main); its E2E spec retained as read-only historical regression evidence. Status reconciled 2026-12-01; this WO confers no execution authority.
 Model tier: GPT-5.6 Sol MAX (GLM-5.3 limit fallback)
 Owner: GPT-5.6 Sol MAX
 Coordinator: GPT-5.6 Sol Ultra current session; final independent exact-diff reviewer/merge owner must be a fresh reviewer context after this lane

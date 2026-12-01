@@ -1,6 +1,6 @@
 # ENV-COORD-002 — Coordination Guard core + deterministic tests
 
-Status: DELIVERED / CLOSED (2026-10-06, owner-authorized C1 release) — implementation PR #89 merged as `839ff34185dff675a7bfd4adf6350d6b2c1e4eaa`; claim ENV-COORD-002-C1 released at generation 1 with the durable loss/risk record (`docs/work-orders/ENV-COORD-002-C1-RELEASE-RISK-RECORD.md`); final registry closeout PR #100 merged `08c08ebf`. Status reconciled 2026-12-01; this WO confers no execution authority.
+Status: DELIVERED / CLOSED (2026-10-06, owner-authorized C1 release) — guard implementation PR #84 merged `94c1a8f9`; C1 recovery hold recorded via PR #89 (`839ff34185dff675a7bfd4adf6350d6b2c1e4eaa`); C1 released by the owner decision (AUTHORIZE_C1_RELEASE_WITH_DURABLE_LOSS_RISK_RECORD) in PR #97 merged `8899636` — that transition, titled for the water-watch claim registration, carried the release at commit `245979a` (durable risk record `docs/work-orders/ENV-COORD-002-C1-RELEASE-RISK-RECORD.md`); final registry closeout PR #100 merged `08c08ebf`. Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: HIGH (project-control bootstrap)
 Owner / implementation model: GLM-5.3 MAX via ZCode
 Coordinator / integration owner: GPT-5.6 Sol
