@@ -1,5 +1,5 @@
 # WO-E2E-2: prod-profile URL handling — basename-aware goto + href matchers
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `frontend/tests/e2e/fixtures.ts` (new), `frontend/tests/e2e/*.spec.ts` (import swap + href matchers), `frontend/playwright.config.ts` (baseURL normalize 1 บรรทัด)
 Branch: main
 Model tier: **cheap-ok** (สูตร verbatim ครบ — GLM execute ได้เลย)

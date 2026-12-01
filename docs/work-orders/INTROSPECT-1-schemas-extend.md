@@ -1,5 +1,5 @@
 # WO-INTROSPECT-1: extend introspect_schema_api SCHEMAS tuple 3 → 11
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `scripts/introspect_schema_api.py:23` (1 บรรทัด), `reports/schema-snapshot-live.md` (regenerated)
 Branch: main
 Model tier: **cheap-ok** (literal tuple extend + re-run snapshot)

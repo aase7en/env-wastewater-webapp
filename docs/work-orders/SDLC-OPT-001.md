@@ -1,6 +1,6 @@
 # SDLC-OPT-001 — Risk-based SDLC and context-efficiency pass
 
-Status: REVIEW_REQUESTED
+Status: DELIVERED / CLOSED — PR #81 "docs: make ENV SDLC risk-based and context-efficient" merged as `a8fa471` (2026-09-07; no formal GitHub review decision is recorded on that PR — pre-registry-era process, recorded honestly). Status reconciled 2026-12-01; this WO confers no execution authority.
 Risk: LOW (governance/docs only)
 Owner: GPT-5.6 Sol / SDLC Architect
 Base: `origin/main@685037e5c6c94bc11bf307ac2b739eaeec3eebd2`

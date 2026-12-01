@@ -1,6 +1,6 @@
 # ENV-MOBILE-001E — Sol MAX Production Error-Reveal Remediation
 
-Status: RE_REVIEW_REQUESTED (repo canonical: RE-REVIEW_REQUESTED)
+Status: DELIVERED / CLOSED — production remediation COMPLETE / PUSHED (checkpoint `b7c2623168da4d6fac8990a7f90180ee1b1326f1`, verified an ancestor of main; state-backed post-commit reveal + deterministic `auto` scroll in `DailyFormPage.tsx`). Status reconciled 2026-12-01; this WO confers no execution authority.
 Model tier: GPT-5.6 Sol MAX
 Owner: GPT-5.6 Sol MAX
 Coordinator / independent re-review owner: fresh GPT reviewer context

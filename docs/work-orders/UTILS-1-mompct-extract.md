@@ -1,5 +1,5 @@
 # WO-UTILS-1: extract `momPct` → `lib/utils.ts` (dedupe 2 copies → 1 source of truth)
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `frontend/src/lib/utils.ts` (+ `momPct`), `frontend/src/lib/carbon.ts:91-95`
 (export inline → import), `frontend/src/lib/overview.ts:65-68` (drop inline → import)
 Branch: main

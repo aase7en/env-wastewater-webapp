@@ -1,5 +1,5 @@
 # WO-AUTH-1: แก้ AuthProvider loading race — รอ appUser lookup ก่อน setLoading(false)
-Status: done (2026-07-20, zcode) — commit pending
+Status: done (2026-07-20, zcode) — pre-governance historical note. The original "commit pending" tail predates the claim/registry era and was never reconciled; the 2026-12-01 status sweep did not hunt a landing receipt, so delivery-to-main is UNKNOWN (not claimed either way). This WO confers no execution authority.
 Lane/files: `frontend/src/components/AuthProvider.tsx` (logic เดียว — ไม่แตะ className ใด ๆ)
 Branch: main
 Model tier: **cheap-ok/mid** (Sonnet 5 / GLM — async ordering bug ตรงไปตรงมา แต่ต้องระวัง edge case session เปลี่ยนกลางคัน)
