@@ -1,6 +1,6 @@
 # WO-UX-AN-P001 — Reusable Situation Analytics Presentation Kit
 
-Status: DELIVERED / CLOSED — PR #21 (feature/ux-an-p001) merged on main as `553247fd38bfb210702a18601644a62b86a5d2ee` (Review Queue 2026-08-23: APPROVED and merged); pre-registry lane. Status reconciled 2026-12-01; this WO confers no execution authority.
+Status: DELIVERED / CLOSED — PR #21 (feature/ux-an-p001) merged on main as `553247fd38fb210702a18601644a62b86c5d2ee3` (Review Queue 2026-08-23: APPROVED and merged); pre-registry lane. Status reconciled 2026-12-01; this WO confers no execution authority.
 Owner: GLM 5.3
 Reviewer: GPT architecture/UX reviewer
 Parallel safety: MAY RUN IN PARALLEL with DT-VIS-P001 because owned production files do not overlap.

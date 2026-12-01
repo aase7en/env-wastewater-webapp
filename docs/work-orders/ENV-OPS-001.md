@@ -1,6 +1,6 @@
 # ENV-OPS-001 - Operations attention board contract
 
-Status: MERGE_READY (contract reviewed at c830672b1e31b178970937fe18666f862788004a; production mutation not yet started)
+Status: CONTRACT DELIVERED / MERGED — contract reviewed at `c830672b1e31b178970937fe18666f862788004a` and merged (registry dependency record: "reviewed and merged with read-only two-source scope and A1-A16 acceptance matrix"); the first bounded slice ENV-OPS-001A-C1 delivered and CLOSED (implementation PR #107 `bf9bc539`, closeout PR #108 `e6bb3f0`). The parent's remaining scope was never activated — any further work requires a NEW reviewed claim transition. Status reconciled 2026-12-01; this WO confers no execution authority.
 Owner / architect: GPT-5.6 Sol
 Implementation/review owner: assigned per bounded slice
 Repository: `aase7en/env-wastewater-webapp`
