@@ -1,7 +1,10 @@
 # ENV-MAINT-001 — Post-v1.0.1 P3 maintenance bundle → v1.0.2, then WAITING_REAL_FEEDBACK (Work Order)
 
-สถานะ: **IN PROGRESS — D4 เสร็จ, implementation PR เปิดรอรีวิวอิสระ
-(STOP ที่ REVIEW_REQUESTED — ห้าม merge โดย implementer เสมอ)** claim
+สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01: implementation merged
+via PR #174 `b4cfd4d` (second parent = D5-APPROVED reviewed head
+`55b85f8`); claim `ENV-MAINT-001-C1` CLOSED generation 1 (2026-11-12);
+บันทึกเดิม: IN PROGRESS — D4 เสร็จ รอรีวิวอิสระ (ห้าม implementer merge
+เสมอ เป็นกฎเดิม)** claim
 `ENV-MAINT-001-C1` generation 1; implementation base
 `16db009d319a0afdcff4e368b3d8395ded58c4f1` = merge SHA ของ transition PR
 #173 (main หลัง transition รีวิวแล้ว merge 12 พฤศจิกายน 2569); สาขา

@@ -1,6 +1,6 @@
 # ENV-WASTE-CARBON-001 — Integrated Waste/Plastic/Carbon/T-VER View (Work Order, C1 slice)
 
-Claim: `ENV-WASTE-CARBON-001-C1` (generation 1) · Status: IMPLEMENTING
+Claim: `ENV-WASTE-CARBON-001-C1` (generation 1) · Status: DELIVERED / CLOSED — reconciled 2026-12-01 (implementation merged via PR #121 `2df0bcd`, second parent = D5-APPROVED reviewed head `245c29a`; closeout PR #122 `76eeff1`; claim CLOSED 2026-10-14; เดิม: IMPLEMENTING). Status reconciled 2026-12-01; this WO confers no execution authority.
 D3 is SPLIT by track (AGENTS.md ownership): **D3a (Track Z = GLM-5.3 MAX)** implements `frontend/src/lib/sustainability/family-state.ts` to the frozen D2 unit contract (business logic/data contract work). **D3b (Track F = Codex CLI `gpt-6-sol` @ max)** implements the page/layout work — `SustainabilityPage.tsx`, `App.tsx` route wiring, `AppShell.tsx` nav entry — consuming family-state as a read-only import. Codex authorization: owner's 2026-10-14 steer (verbatim-in-substance: "ทำงานต่อที่ค้างให้จบ โดยใช้ JEV AI และ GPT6-Sol ช่วยในงานที่เหมาะสม" = finish the pending work, using GPT-6 Sol for the appropriate tasks; the only pending model-gated work on this Goal was THIS lane's D3b, and the gate ask named exactly a Codex model for it). GLM-5.3 MAX also retains claim coordination, D1 contracts, D2 RED-first tests, D4 integration.
 Base main at transition authoring: `4e65bc1d5b92f35b5f3e8434969cc02546ed9556`
 

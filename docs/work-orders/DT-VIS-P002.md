@@ -1,6 +1,6 @@
 # DT-VIS-P002 — ภาษาการเคลื่อนไหวผิวน้ำบ่อเติมอากาศ (Work Order — bounded first slice)
 
-สถานะ: **IMPLEMENTED — REVIEW_REQUESTED** (implementation branch
+สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01** (implementation merged via PR #165 `85b0dd3`, second parent = D5-APPROVED reviewed head `9d008a9`; claim `DT-VIS-P002-C1` CLOSED generation 1, 2026-11-12; บันทึกเดิม: IMPLEMENTED — REVIEW_REQUESTED) (implementation branch
 `feat/dt-vis-p002` จาก main `92a0f01` ใน worktree ที่จดทะเบียน; PR เปิดรอ
 รีวิวอิสระ — lane ผู้ implement ห้าม merge; ดู in/checkpoint ทั้งหมดใน
 `docs/ai/handoffs/DT-VIS-P002-CODEX.md`) claim `DT-VIS-P002-C1`
