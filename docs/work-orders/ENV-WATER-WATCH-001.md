@@ -1,6 +1,6 @@
 # ENV-WATER-WATCH-001 — Uthai/Ayutthaya Water Watch public infographic vertical slice
 
-Status: DELIVERED / CLOSED (2026-10-06) — repair PR #93 merged as `c5fa87c9` (second parent = reviewed head `c8364fd`; R3 APPROVED issuecomment-6011184241; exact-head CI success); claim ENV-WATER-WATCH-001-R1 CLOSED (registry closeout transition merged as PR #100 `08c08ebf`). Status reconciled 2026-12-01; this WO confers no execution authority.
+Status: DELIVERED (2026-10-06) / claim CLOSED effective on registry closeout PR #100 merge (2026-10-07) — repair PR #93 merged as `c5fa87c9` (second parent = reviewed head `c8364fd`; R3 APPROVED issuecomment-6011184241; exact-head CI success); claim ENV-WATER-WATCH-001-R1 CLOSED (registry closeout transition merged as PR #100 `08c08ebf`). Status reconciled 2026-12-01; this WO confers no execution authority.
 Owner / integrator: GPT-5.6 Sol
 Visual implementation lane: SunDay-Worker 2 (ownership transferred after Worker 1 Active Project drift was detected; bounded repository mutation)
 Core/data review owner: GLM-5.3 MAX when the source/risk contract reaches review

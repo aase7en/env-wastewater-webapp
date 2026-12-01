@@ -2,9 +2,9 @@
 
 สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01: implementation merged
 via PR #174 `b4cfd4d` (second parent = D5-APPROVED reviewed head
-`55b85f8`); claim `ENV-MAINT-001-C1` CLOSED generation 1 (2026-11-12);
+`55b85f8`); claim `ENV-MAINT-001-C1` CLOSED generation 1 (recorded 2026-11-12; effective on closeout PR #175 merge, 2026-11-13);
 บันทึกเดิม: IN PROGRESS — D4 เสร็จ รอรีวิวอิสระ (ห้าม implementer merge
-เสมอ เป็นกฎเดิม)** claim
+เสมอ เป็นกฎเดิม; this WO confers no execution authority)** claim
 `ENV-MAINT-001-C1` generation 1; implementation base
 `16db009d319a0afdcff4e368b3d8395ded58c4f1` = merge SHA ของ transition PR
 #173 (main หลัง transition รีวิวแล้ว merge 12 พฤศจิกายน 2569); สาขา

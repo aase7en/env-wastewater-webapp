@@ -2,9 +2,9 @@
 
 สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01: implementation merged
 via PR #177 `64764f9` (second parent = D5-APPROVED reviewed head
-`8b29d36`); claim `ENV-UNDO-001-C1` CLOSED generation 1 (2026-11-12);
+`8b29d36`); claim `ENV-UNDO-001-C1` CLOSED generation 1 (recorded 2026-11-12; effective on closeout PR #178 merge, 2026-11-13);
 บันทึกเดิม: IMPLEMENTED — รอรีวิวอิสระ (ห้าม implementer merge เสมอ
-เป็นกฎเดิม)** claim
+เป็นกฎเดิม; this WO confers no execution authority)** claim
 `ENV-UNDO-001-C1` generation 1; implementation base = `5ea4f71f20d940521606737d22ea27fd17fda283`
 (merge SHA ของ transition PR #176 — ตรวจ fetched/clean/ff ก่อนเริ่ม D2);
 สาขา `feat/env-undo-001` ใน worktree

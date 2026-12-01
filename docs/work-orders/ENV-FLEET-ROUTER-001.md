@@ -1,6 +1,6 @@
 # ENV-FLEET-ROUTER-001 — Live JEV Route + Terra Admission + Delegated-Decision Policy (Work Order, C1 slice)
 
-Status: DELIVERED / CLOSED — claim registered via PR #151 (merge `3b5ab26`); implementation PR #152 merged as `a0cb6d0` (second parent = D5-APPROVED head `301a621`); claim ENV-FLEET-ROUTER-001-C1 CLOSED generation 1 (closeout merged 2026-11-08). Chronology note: the runtime route-table alignment (ENV-ROUTE-ALIGN-001, PR #130 merged `c2803fe`) landed in October 2026, BEFORE this claim's registration. The original status line was truncated mid-sentence; its dangling continuation is folded into this 2026-12-01 reconciliation. This WO confers no execution authority.
+Status: DELIVERED / CLOSED — claim registered via PR #151 (merge `3b5ab26`); implementation PR #152 merged as `a0cb6d0` (second parent = D5-APPROVED head `301a621`); claim ENV-FLEET-ROUTER-001-C1 CLOSED generation 1 (closure recorded 2026-11-08; closeout PR #153 merged 2026-11-09). Chronology note: the runtime route-table alignment (ENV-ROUTE-ALIGN-001, PR #130 merged `c2803fe`) landed in October 2026, BEFORE this claim's registration. The original status line was truncated mid-sentence; its dangling continuation is folded into this 2026-12-01 reconciliation. This WO confers no execution authority.
 Task: `ENV-FLEET-ROUTER-001`. Claim:
 `ENV-FLEET-ROUTER-001-C1` (generation 1, registered via PR #151, merge
 `3b5ab26`). Base: implementation branch `feat/env-fleet-router-001` cut from

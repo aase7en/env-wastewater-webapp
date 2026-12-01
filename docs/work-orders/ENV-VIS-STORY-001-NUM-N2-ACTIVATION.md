@@ -1,6 +1,6 @@
 # ENV-VIS-STORY-001-NUM-N2-ACTIVATION — เปิดใช้ N2 ปริมาตรที่สัมผัสระหว่างช่วงเหตุการณ์ (Work Order, C2 slice)
 
-สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01** (implementation merged via PR #161 `c02378d`, second parent = R2-APPROVED reviewed head `9d65fc4`; claim `ENV-VIS-STORY-001-NUM-C2` CLOSED generation 1, closeout merged 2026-11-12; บันทึกเดิม: IMPLEMENTATION DELIVERED — REVIEW_REQUESTED อัปเดต 11 พ.ย. 2569) —
+สถานะ: **DELIVERED / CLOSED — reconciled 2026-12-01** (implementation merged via PR #161 `c02378d`, second parent = R2-APPROVED reviewed head `9d65fc4`; claim `ENV-VIS-STORY-001-NUM-C2` CLOSED generation 1, closeout merged 2026-11-12; บันทึกเดิม: IMPLEMENTATION DELIVERED — REVIEW_REQUESTED อัปเดต 11 พ.ย. 2569; this WO confers no execution authority) —
 claim `ENV-VIS-STORY-001-NUM-C2` generation 1; สาขา implementation
 `feat/env-visstory-001num-n2` ตั้งจาก main @ `75b2014`
 (`75b201454475d5e812abe1e2ca442ef0d33e9e51`); lane หยุดที่ REVIEW_REQUESTED —
