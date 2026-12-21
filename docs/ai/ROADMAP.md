@@ -260,6 +260,16 @@ Owner request 2026-11-09: preserve the runnable HTML Three.js V3 concept and ext
 
 This is a **reference/backlog**, not a release/implementation claim. Integrate through existing Twin/Flow/P003 callouts; coordinate with P002 water-motion and ENV-VIS-STORY's separated process explanation/scenario contracts. As-built volume/elevation/route confirmation is pending: the process knowledge document records 50 and 15.42 m³ sketch annotations; older visual concepts mention different numbers. No operational telemetry, simulated values, automatic flow or per-equipment state can be inferred from visuals.
 
+### ENV-WWTP-IMMERSIVE-25D — 2.5D Monitor redesign (DESIGN_ONLY / NOT_CLAIMED)
+
+Owner direction recorded 2026-12-21: use pre-rendered isometric/cutaway visuals, synchronized DOM/SVG/Canvas 2D overlays, and a readable Monitor separate from data entry. This is the planned direction for the new 2.5D Monitor, not authorization to replace the current renderer or start coding. The archived Three.js V3 remains a historical reference.
+
+- [Design and architecture](digital-twin/immersive-25d/01-DESIGN-ARCHITECTURE-IMMERSIVE-25D.md)
+- [11-frame asset manifest](digital-twin/immersive-25d/02-ASSET-GENERATION-MANIFEST.md)
+- [Future implementation prompt](digital-twin/immersive-25d/03-CODEX-ANTIGRAVITY-MASTER-PROMPT.md)
+
+Next, only after explicit activation: verify the source contracts and prototype L0 → one zone using synthetic fixtures; then review wider assets, data entry and authorized integration as separate slices. No change to the current-work registry, source, assets or deployment in this roadmap update.
+
 ## M5 — External Environmental Intelligence
 
 ### ENV-INT-P001 - Source + provenance contract - CLOSED / MERGED
