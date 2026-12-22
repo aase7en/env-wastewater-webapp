@@ -266,7 +266,7 @@ Owner direction recorded 2026-12-21: use pre-rendered isometric/cutaway visuals,
 
 - [Design and architecture](digital-twin/immersive-25d/01-DESIGN-ARCHITECTURE-IMMERSIVE-25D.md)
 - [11-frame asset manifest](digital-twin/immersive-25d/02-ASSET-GENERATION-MANIFEST.md)
-- [Future implementation prompt](digital-twin/immersive-25d/03-CODEX-ANTIGRAVITY-MASTER-PROMPT.md)
+- [Primary redesign prompt (owner revision 2026-12-22)](digital-twin/immersive-25d/03-CODEX-ANTIGRAVITY-MASTER-PROMPT.md) — supersedes the earlier prompt; design only.
 
 Next, only after explicit activation: verify the source contracts and prototype L0 → one zone using synthetic fixtures; then review wider assets, data entry and authorized integration as separate slices. No change to the current-work registry, source, assets or deployment in this roadmap update.
 
