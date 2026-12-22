@@ -90,6 +90,10 @@ Potential stages after separate domain and visual work orders:
 
 Site drawings should determine topology and dimensions. Do not infer a complete plant from generic diagrams.
 
+### Proposed Monitor direction — Immersive 2.5D (DESIGN_ONLY)
+
+[Design, asset manifest and future agent prompt](immersive-25d/01-DESIGN-ARCHITECTURE-IMMERSIVE-25D.md) capture the owner’s latest redesign direction. Start with one preview slice (overview → one zone), synthetic telemetry and accessible controls, then expand scenes and integration only after review and authorization. This planning track does not activate a work order or replace the current route, 3D runtime, or archived V3 reference.
+
 ## Phase 3 — Realtime telemetry
 
 Status: FUTURE
