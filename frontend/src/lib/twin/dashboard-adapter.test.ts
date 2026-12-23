@@ -76,6 +76,103 @@ describe("wastewater twin domain", () => {
     expect(tank.tdsMgL.value).toBeNull();
   });
 
+  it.each([
+    ["0", 0],
+    [" 0 ", 0],
+    ["432", 432],
+    ["-0.5", -0.5],
+    ["1.", 1],
+    [".5", 0.5],
+    ["+1.25E-2", 0.0125],
+    ["1e3", 1000],
+    ["-0.5e+2", -50],
+    ["  +1.25E-2  ", 0.0125],
+    [0, 0],
+    [432, 432],
+  ])("accepts strictly finite decimal value %j", (tds_aeration, expected) => {
+    const tank = dashboardRowToTwinState({
+      reading_date: "2026-08-14",
+      tds_aeration,
+    }).assets[AERATION_TANK_ID];
+    expect(tank).toBeDefined();
+    if (!tank) throw new Error("Aeration tank asset missing");
+
+    expect(tank.tdsMgL).toEqual({
+      value: expected,
+      source: "manual-snapshot",
+      observedAt: null,
+      provenance: { acquisition: "manual-daily-snapshot" },
+      freshness: "unknown",
+    });
+  });
+
+  it.each([
+    "",
+    "   ",
+    "\t\n",
+    "0x10",
+    "0b10",
+    "0o7",
+    "NaN",
+    "Infinity",
+    "-Infinity",
+    "1e309",
+    "-1e309",
+    "12abc",
+    "abc12",
+    "1 2",
+    "1,000",
+    "1.2.3",
+    "+",
+    "-",
+    ".",
+    "e3",
+    "1e",
+    "1e+",
+    "0x1p2",
+  ])("rejects non-decimal or non-finite string %j", (tds_aeration) => {
+    const tank = dashboardRowToTwinState({
+      reading_date: "2026-08-14",
+      tds_aeration,
+    }).assets[AERATION_TANK_ID];
+    expect(tank).toBeDefined();
+    if (!tank) throw new Error("Aeration tank asset missing");
+
+    expect(tank.tdsMgL).toEqual({
+      value: null,
+      source: "unavailable",
+      observedAt: null,
+      provenance: { acquisition: "unknown" },
+      freshness: "unknown",
+    });
+  });
+
+  it("keeps missing or non-finite numeric tds_aeration unavailable", () => {
+    const values = [null, Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY];
+    for (const tds_aeration of values) {
+      const tank = dashboardRowToTwinState({
+        reading_date: "2026-08-14",
+        tds_aeration,
+      }).assets[AERATION_TANK_ID];
+      expect(tank).toBeDefined();
+      if (!tank) throw new Error("Aeration tank asset missing");
+
+      expect(tank.tdsMgL).toEqual({
+        value: null,
+        source: "unavailable",
+        observedAt: null,
+        provenance: { acquisition: "unknown" },
+        freshness: "unknown",
+      });
+    }
+
+    const absent = dashboardRowToTwinState({ reading_date: "2026-08-14" }).assets[AERATION_TANK_ID];
+    expect(absent).toBeDefined();
+    if (!absent) throw new Error("Aeration tank asset missing");
+    expect(absent.tdsMgL.value).toBeNull();
+    expect(absent.tdsMgL.source).toBe("unavailable");
+  });
+
   it("supports historical mode without changing mapping semantics", () => {
     const state = dashboardRowToTwinState({ reading_date: "2025-01-02" }, "historical");
     expect(state.mode).toBe("historical");
