@@ -54,6 +54,10 @@ Responsive interpretation:
 
 This pattern should primarily refine the future Digital Twin operational-panel lane and its integration with Command Center, Operations, and Analytics rather than create a separate parallel dashboard system.
 
+### 2.2 Immersive Layer Explorer — owner-requested 2026-12-31
+
+For Digital Twin exploration, read [ENV Immersive Layer Explorer](ENV-IMMERSIVE-LAYER-EXPLORER.md) before designing the next bounded visual work order. The additive pattern is **anchored hotspot → continuous spatial zoom → equipment/component depth → reversible breadcrumb or illustrated relationship map**. Preserve the existing 2.5D art, approved flow-state semantics, accessibility and data honesty. Map discovery progress is distinct from operations and telemetry. Every future visual worker must reference the exact design revision and its authorized scope; this direction does not activate a new production lane.
+
 ## 3. Two-mode responsive product rule
 
 ### 3.1 Dashboard / intelligence surfaces
